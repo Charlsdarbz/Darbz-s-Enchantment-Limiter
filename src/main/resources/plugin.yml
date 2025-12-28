@@ -1,0 +1,12 @@
+name: EnchantLimiter
+version: '1.21.x'
+main: org.darbz.EnchantLimiter.EnchantLimiter
+api-version: '1.21'
+prefix: EL
+authors: [ _Darbz_ ]
+description: Simple to configure enchantment limiter for minecraft 1.21.x
+website: https://darbz-skripting-experience-pf.carrd.co/
+commands:
+  enchantlimiter-rlc:
+    permission: op
+    permission-message: You dont have the required permission to execute this command.

@@ -1,0 +1,4 @@
+limited-enchants:
+  fire_aspect:
+    max-enchant: 2
+    limit-in-world: all
