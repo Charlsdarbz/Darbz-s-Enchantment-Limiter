@@ -1,9 +1,3 @@
-# Darbz-s-Enchantment-Limiter
-Darbz’s EnchantLimiter is a lightweight, performance-friendly Paper/Spigot plugin that lets you limit, downgrade, or completely ban specific enchantments using a simple YAML config.
-
-
-
-
 # EnchantLimiter
 
 **EnchantLimiter** is a flexible Minecraft plugin that allows you to limit or ban enchantments on your server, with support for world-specific rules. Control which enchantments are allowed, set maximum levels, or ban them entirely.  
@@ -23,7 +17,7 @@ Darbz’s EnchantLimiter is a lightweight, performance-friendly Paper/Spigot plu
 
 1. **Download the plugin** JAR file and place it in your server’s `plugins` folder.  
 2. **Start the server** to generate the default configuration files.  
-3. **Open `config.yml`** (or `enchantments.yml` depending on your setup) and define your enchantment limits.  
+3. **Open `banned-enchantments.yml`** and define your enchantment limits.  
 4. **Apply changes without restarting:** Run the command:
 
    ```
